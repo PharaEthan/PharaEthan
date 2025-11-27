@@ -77,7 +77,7 @@ Here is where I keep my personal curated list of:
 - Scientific papers
 
 <div align="center">
-  <a href="https://github.com/PharaEthan/PharaEthan/wiki" target="_blank">
+  <a href="https://github.com/PharaEthan/PharaEthan/wiki/Developer-Bibliography" target="_blank">
     <img src="https://img.shields.io/badge/📘%20Open%20Bibliography-4b6cb7?style=for-the-badge"/>
   </a>
 </div>
