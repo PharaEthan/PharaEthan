@@ -11,7 +11,7 @@
 Currently studying at:
   
 - 🇫🇷 <b>Epitech</b> — MSc in Software Engineering
-- 🇰🇷 <b>Keimyung University</b> — Game Development & VR/AR Developers
+- 🇰🇷 <b>Keimyung University</b> — Game Development
 
 I’m a simple guy with two lifelong passions:  
 🦖 **dinosaurs** and 🏺 **ancient civilizations**.<br />
